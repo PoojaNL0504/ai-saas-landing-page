@@ -1,0 +1,21 @@
+button, .btn, .feature-card, .pricing-card, .testimonial-card {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.feature-card:hover,
+.pricing-card:hover,
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.glow-bg {
+    position: absolute;
+    width: 400px;
+    opacity: 0.6;
+    filter: blur(40px);
+    transform: translateZ(-100px);
+}
